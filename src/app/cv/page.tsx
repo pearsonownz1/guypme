@@ -27,18 +27,18 @@ const contact = [
 const roles: { title: string; org: string; dates: string; bullets: string[] }[] =
   [
     {
-      title: "Vice President of Product / Chief Operating Officer",
-      org: "GEO Credential Services (GCS.org) · CredPronto",
+      title: "Vice President of Product",
+      org: "GEO Credential Services (GCS.org)",
       dates: "2025 – Present",
       bullets: [
-        "Lead CredPronto — AI-suggested U.S. equivalencies across 249 education systems and 4,241 credentials — and the 1,074-page World Credentials Reference.",
-        "Run product and AI document workflows for 20,000+ U.S. immigration evaluations, with human-in-the-loop review and turnaround of 5–7 business days (1–2 day rush).",
+        "Lead credential evaluation reference and AI document workflow products: AI-suggested U.S. equivalencies across 249 education systems and 4,241 credentials, and the 1,074-page World Credentials Reference.",
+        "Run those AI document workflows across 20,000+ U.S. immigration evaluations over a decade, cutting turnaround to 5–7 business days.",
         "Product-manage Notara’s agent-to-agent signing — owner-set delegations, limits, audit trails, and human approval — and a team of 30+ AI agents across product, engineering, QA, research, and go-to-market, connected through MCP.",
       ],
     },
     {
       title: "Director of Product: eSign, Notary, Identity & API",
-      org: "PandaDoc · Remote · Promoted from General Manager, Notary Products",
+      org: "PandaDoc (Remote)",
       dates: "2023 – 2025",
       bullets: [
         "Directed four product lines — eSignature, Notary, Identity Verification, and Developer API — as PandaDoc surpassed $100M ARR ($1B valuation) and oversaw a payments acquisition.",
@@ -47,8 +47,8 @@ const roles: { title: string; org: string; dates: string; bullets: string[] }[] 
       ],
     },
     {
-      title: "Co-Founder & General Manager",
-      org: "LiveNotary (acquired by PandaDoc) · Remote",
+      title: "General Manager, Notary Products / Co-Founder, LiveNotary",
+      org: "PandaDoc (via LiveNotary acquisition), Remote",
       dates: "2021 – 2023",
       bullets: [
         "Built a 0-to-1 Remote Online Notarization platform and identity-proofing stack (KBA, credential analysis, biometrics); scaled 150% and closed the PandaDoc acquisition within 18 months.",
@@ -56,23 +56,35 @@ const roles: { title: string; org: string; dates: string; bullets: string[] }[] 
       ],
     },
     {
-      title: "Head of Product (MyIEE.org) · Founder (CreditEval.com)",
-      org: "International Education Evaluations (2018–2021) · CreditEval.com (2016–2018)",
-      dates: "2016 – 2021",
+      title: "Head of Product",
+      org: "International Education Evaluations, Inc. (MyIEE.org), Laredo, TX",
+      dates: "2018 – 2021",
       bullets: [
-        "Led product at MyIEE, a NACES-accredited firm, as it grew from roughly 5 to 70+ people, cutting processing time 40% and support tickets 25% on records from 100+ countries.",
-        "Founded CreditEval, a credential-evaluation and certified-translation platform across 80+ languages, and led it through an exit to the parent company of Local.com.",
-        "Launched a white-label solution for schools, corporations, and government agencies, and grew the CreditEval user base 200%.",
+        "Led product as the company grew from roughly 5 to 70+ people across credential evaluation and translation product lines for universities, law firms, and immigration professionals.",
+        "Owned the product roadmap for a NACES-accredited credential evaluation platform processing thousands of international records annually across 100+ countries.",
+        "Led design and launch of an online application portal that digitized end-to-end evaluation workflows, reducing processing time by 40% and support tickets by 25%.",
+        "Developed integrations with university admissions and immigration case management platforms for electronic report delivery.",
+      ],
+    },
+    {
+      title: "Founder",
+      org: "CreditEval.com, Los Angeles, CA (Remote)",
+      dates: "2016 – 2018",
+      bullets: [
+        "Founded CreditEval and led several product lines through an exit to the parent company of Local.com.",
+        "Managed the product lifecycle for a SaaS credential evaluation and certified translation platform serving business and consumer customers across 80+ languages.",
+        "Launched a white-label solution enabling schools, corporations, and government agencies to offer branded evaluation services.",
+        "Drove customer acquisition initiatives that grew the user base by 200% through data analytics and A/B-optimized conversion funnels.",
       ],
     },
     {
       title: "Project Manager, Logistics & Cyber Operations",
-      org: "U.S. Air Force · 688th Cyberspace Wing, 62nd Airlift Wing, 48th & 8th Fighter Wings",
+      org: "United States Air Force (62nd Airlift Wing 2014–2016, 688th Cyberspace Wing 2012–2014, 48th Fighter Wing 2010–2012, 8th Fighter Wing 2008–2010)",
       dates: "2008 – 2016",
       bullets: [
-        "62nd Airlift Wing, Joint Base Lewis-McChord: directed warehouse and parts distribution for 40+ C-17 aircraft and 3,600+ annual sorties; supervised 15+ supply technicians. Lean Six Sigma cut fulfillment time 25% and cleared $1.2M in excess inventory.",
-        "688th Cyberspace Wing: managed logistics and infrastructure for the Air Force’s first cyberspace wing — 1,388 personnel across seven installations — under Top Secret / SCI, with no security incidents over 24 months.",
-        "Flight-line supply for 20+ F-15E aircraft at RAF Lakenheath (97%+ fill rate) and 45+ F-16 aircraft at Kunsan (98%+ supply response), plus a Royal Air Force partnership that cut procurement lead times 15%.",
+        "62nd Airlift Wing (2014–2016), Joint Base Lewis-McChord: directed warehouse and parts distribution for 40+ C-17 aircraft and 3,600+ annual sorties; supervised 15+ supply technicians. Lean Six Sigma cut fulfillment time 25% and cleared $1.2M in excess inventory.",
+        "688th Cyberspace Wing (2012–2014): managed logistics and infrastructure for the Air Force’s first cyberspace wing — 1,388 personnel across seven installations — under Top Secret / SCI, with no security incidents over 24 months.",
+        "48th Fighter Wing (2010–2012): flight-line supply for 20+ F-15E aircraft at RAF Lakenheath (97%+ fill rate) and a Royal Air Force partnership that cut procurement lead times 15%. 8th Fighter Wing (2008–2010): flight-line supply for 45+ F-16 aircraft at Kunsan (98%+ supply response).",
       ],
     },
   ];
@@ -204,11 +216,12 @@ export default function CvPage() {
             of the first Remote Online Notarization platforms in the U.S., and
             sold it to PandaDoc; then directed eSignature, Notary, Identity
             Verification, and Developer API as PandaDoc passed $100M ARR ($1B
-            valuation). Former Head of Product at MyIEE.org and founder of
-            CreditEval (exited to the parent company of Local.com). Today leads
-            GEO Credential Services and CredPronto — agentic AI and 20,000+ U.S.
-            immigration evaluations — and has built teams across Latin America,
-            Asia, and Eastern Europe.
+            valuation). Founded CreditEval.com (exited to the parent company of
+            Local.com), then served as Head of Product at International
+            Education Evaluations, Inc. (MyIEE.org). Today leads GEO Credential
+            Services (GCS.org) — credential evaluation reference and AI document
+            workflow products, including 20,000+ U.S. immigration evaluations —
+            and has built teams across Latin America, Asia, and Eastern Europe.
           </p>
         </Section>
 
