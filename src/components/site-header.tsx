@@ -21,6 +21,8 @@ export function SiteHeader({
         <Link
           className="site-link"
           href="/projects"
+          // Prefetching /projects from the CV injects that page's images into this document.
+          prefetch={current === "cv" ? false : undefined}
           aria-current={current === "projects" ? "page" : undefined}
         >
           Projects
