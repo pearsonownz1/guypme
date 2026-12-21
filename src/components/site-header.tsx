@@ -7,7 +7,11 @@ const contact = {
   x: "https://x.com/GuyPearsonzzud",
 };
 
-export function SiteHeader({ current }: { current?: "home" | "projects" }) {
+export function SiteHeader({
+  current,
+}: {
+  current?: "home" | "projects" | "cv";
+}) {
   return (
     <header className="topbar">
       <Link href="/" className="brand">
@@ -40,6 +44,13 @@ export function SiteHeader({ current }: { current?: "home" | "projects" }) {
         >
           GitHub
         </a>
+        <Link
+          className="site-link"
+          href="/cv"
+          aria-current={current === "cv" ? "page" : undefined}
+        >
+          CV
+        </Link>
         <a
           className="site-link"
           href={contact.x}
